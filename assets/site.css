@@ -12,7 +12,7 @@ body { margin: 0; background: var(--bg); color: var(--fg); line-height: 1.55;
   font: 17px/1.55 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased; overflow-x: hidden; }
 a { color: inherit; }
-img, video { display: block; max-width: 100%; }
+img, video { display: block; max-width: 100%; height: auto; }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 
 /* ambient light */
