@@ -1,8 +1,8 @@
 // Cardio website. Fill these in once each listing is live; until then the
 // buttons show "Coming soon".
 const LINKS = {
-  chrome: "",    // e.g. https://chromewebstore.google.com/detail/cardio/<id>
-  ankiweb: "",   // e.g. https://ankiweb.net/shared/info/<number>
+  chrome: "https://chromewebstore.google.com/detail/cardio/lmcfjiflmhddbodpoleacikbdgiknchg",
+  ankiweb: "https://ankiweb.net/shared/info/1854395035",
   issues: "https://github.com/ElliotJDavies/cardio-anki-addon/issues",
 };
 
